@@ -74,7 +74,7 @@ In other words, we expect attributes parsed with `parse_limited` to be reparsed 
 
 [attributes_page]: ../attributes.md
 [lowering]: ./lowering.md
-[hir_attrs]: https://doc.rust-lang.org/nightly/nightly-rustc/rustc_hir/attrs/index.html
+[hir_attrs]: https://doc.rust-lang.org/nightly/nightly-rustc/rustc_hir/index.html
 [attr_parsing]: https://doc.rust-lang.org/nightly/nightly-rustc/rustc_attr_parsing/
 [attribute_parsers]: https://doc.rust-lang.org/nightly/nightly-rustc/rustc_attr_parsing/context/static.ATTRIBUTE_PARSERS.html
 [builtin_attributes]: https://doc.rust-lang.org/nightly/nightly-rustc/rustc_feature/builtin_attrs/static.BUILTIN_ATTRIBUTES.html
